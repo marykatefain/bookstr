@@ -3,9 +3,9 @@
 
 **URL**: [https://bookstr.xyz](https://bookstr.xyz)
 
-Bookstr is a Goodreads or Storygraph alternative built on Nostr built with Lovable AI. 
+Bookstr is a home for readers: book videos, reviews, reading shelves, and monthly book clubs. Try it at https://bookstr.xyz.
 
-**Bookstr is just a prototype for now! No functionality is promised :)**
+This repository holds the first version, from 2025. Bookstr was rebuilt in December 2026, and the current code is on ngit: https://gitworkshop.dev/npub1jvnpg4c6ljadf5t6ry0w9q0rnm4mksde87kglkrc993z46c39axsgq89sc/bookstr
 
 ![Bookstr Homepage](https://repository-images.githubusercontent.com/950351951/418a257b-4434-4d6f-97fe-eddceb6aa320)
 
